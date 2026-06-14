@@ -1,0 +1,23 @@
+body{
+  background-image: url(apps.17382.13510798885735219.9735d495-578c-4a4c-b892-3eb3a780b3a0.d3792486-cf98-40c0-a2c1-d6443f0e2b70.jpg) ;
+ width:100%;
+  height: 100%;
+  
+  
+}
+#text1{
+  width: 350px ;
+  height: 200px;
+  background: red;
+  background-image: url(images.jpeg);
+  background-size: contain;
+}
+button{
+  display: block;
+  margin: auto;
+  background-color: cyan;
+  border:10px;
+  margin-top: 20px;
+  text-decoration-color: cadetblue;
+  
+}
